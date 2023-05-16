@@ -2,8 +2,8 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 
 ## **Table Of Contents**
 ### [**Machine**](https://github.com/Subaru112/Sol/wiki/Globals#machine-1)
-- `Part Machine`
-- `string Machine.GUID`
+- [`Part Machine`](https://github.com/Subaru112/Sol/wiki/Globals#machine-1)
+- [`string Machine.GUID`](https://github.com/Subaru112/Sol/wiki/Globals#string-machineguid)
 - `void Machine:Shutdown()`
 - `void Machine:Send(any data)`
 - `event Machine.DataReceived(any data)`
