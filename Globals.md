@@ -43,6 +43,37 @@ Machine:Shutdown()
 
 ***
 
+### **`void Machine:Send(any data)`**
+> Sends Data to all other Machines that are connected to the network using Ports. Can use nultiple arguments.
+
+**Code Example**
+
+This code will send the GUID of the Machine and a string `"Ping"` after 1 second
+```lua
+wait(1)
+Machine:Send(Machine.GUID,"Ping")
+```
+
+***
+
+### **`event Machine.DataReceived(any data)`**
+> Fires when the Machine receives any Data that was sent using the `:Send` method.
+
+**Code Example**
+
+> This code is a continuation of the one from above and to see results it should be executed by a different Machine.
+
+The code will listen for a GUID as the first argument and if it receives a string `"Ping"` as the second argument then it will generate a Beep noise.
+```lua
+Machine.DataReceived:Connect(function(GUID,message)
+if message == "Ping" then
+Beep(1)
+end
+end)
+```
+
+***
+
 # **Getting Ports**
 > Ports allow the Machine to access and communicate with other parts
 ### **`Part GetPort(int id)`**
