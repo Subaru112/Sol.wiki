@@ -7,7 +7,6 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 - `void Machine:Shutdown()`
 - `void Machine:Send(any data)`
 - `event Machine.DataReceived(any data)`
-> Machine is the Part running the code
 ### **Getting Ports**
 - `Part GetPort(int id)`
 ### **JSON Functions**
@@ -28,4 +27,18 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 This code will print the GUID of the Machine
 ```lua
 print(Machine.GUID)
+```
+
+***
+
+# **Getting Ports**
+> Ports allow the Machine to access and communicate with other parts
+### **`Part GetPort(int id)`**
+> Returns a Port with the given ID if one is attached to the Machine.
+
+**Code Example**
+
+This code will return the Port with the PortID `1`
+```lua
+local Port1 = GetPort(1)
 ```
