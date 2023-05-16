@@ -2,16 +2,19 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 
 ## **Table Of Contents**
 ## **Machine**
-- * Part Machine
-- string Machine.GUID
-- void Machine:Shutdown()
-- void Machine:Send(any data)
-- event Machine.DataReceived(any data)
+- `Part Machine`
+- `string Machine.GUID`
+- `void Machine:Shutdown()`
+- `void Machine:Send(any data)`
+- `event Machine.DataReceived(any data)`
 > Machine is the Part running the code
+
 
 - string JSONEncode(any data)
 - table JSONDecode(string json)
 
+
 - Part GetPort(int id)
+
 
 - void Beep (number pitch)
