@@ -15,3 +15,15 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 - `table JSONDecode(string json)`
 ### **Misc**
 - `void Beep (number pitch)`
+
+***
+
+## **Machine**
+> Machine is the Part running the code.
+### **string Machine.GUID**
+> Returns the GUID of the Machine
+**Code Example**
+This code will print the GUID of the Machine
+```lua
+print(Machine.GUID)
+```
