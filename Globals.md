@@ -18,9 +18,9 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 
 ***
 
-## **Machine**
+# **Machine**
 > Machine is the Part running the code.
-### **string Machine.GUID**
+### `**string Machine.GUID**`
 > Returns the GUID of the Machine
 **Code Example**
 This code will print the GUID of the Machine
