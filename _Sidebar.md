@@ -1,3 +1,3 @@
 test sidebar
-- test
-= test
+- [test](https://github.com/Subaru112/Sol/wiki)
+= [another](https://github.com/Subaru112/Sol/wiki)
