@@ -7,7 +7,7 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 - `void Machine:Shutdown()`
 - `void Machine:Send(any data)`
 - `event Machine.DataReceived(any data)`
-### **Getting Ports**
+### [**Getting Ports**](https://github.com/Subaru112/Sol/wiki/Globals#getting-ports-1)
 - `Part GetPort(int id)`
 ### **JSON Functions**
 - `string JSONEncode(any data)`
