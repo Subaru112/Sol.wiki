@@ -1,0 +1,1 @@
+If you are looking for Roblox Lua Globals then you will find them [here](https://create.roblox.com/docs/reference/engine/globals/LuaGlobals), however a few of them are disabled due to reasons.
