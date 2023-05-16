@@ -2,7 +2,7 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 
 ## **Table Of Contents**
 ## **Machine**
-- `Part Machine`
+- ``Part Machine``
 - string Machine.GUID
 - void Machine:Shutdown()
 - void Machine:Send(any data)
