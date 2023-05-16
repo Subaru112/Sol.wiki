@@ -4,7 +4,7 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 ### [**Machine**](https://github.com/Subaru112/Sol/wiki/Globals#machine-1)
 - [`Part Machine`](https://github.com/Subaru112/Sol/wiki/Globals#machine-1)
 - [`string Machine.GUID`](https://github.com/Subaru112/Sol/wiki/Globals#string-machineguid)
-- `void Machine:Shutdown()`
+- [`void Machine:Shutdown()`](https://github.com/Subaru112/Sol/wiki/Globals#void-machineshutdown)
 - `void Machine:Send(any data)`
 - `event Machine.DataReceived(any data)`
 ### [**Getting Ports**](https://github.com/Subaru112/Sol/wiki/Globals#getting-ports-1)
