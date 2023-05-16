@@ -31,6 +31,18 @@ print(Machine.GUID)
 
 ***
 
+### **`void Machine:Shutdown()`**
+> Turns off the machine
+
+**Code Example**
+
+This code will turn off the Machine
+```lua
+Machine:Shutdown()
+```
+
+***
+
 # **Getting Ports**
 > Ports allow the Machine to access and communicate with other parts
 ### **`Part GetPort(int id)`**
