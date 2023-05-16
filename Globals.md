@@ -1,7 +1,7 @@
 If you are looking for Roblox Lua Globals then you will find them [here](https://create.roblox.com/docs/reference/engine/globals/LuaGlobals), however a few of them are disabled due to reasons.
 
 ## **Table Of Contents**
-### **Machine**
+### [**Machine**](https://github.com/Subaru112/Sol/wiki/Globals#machine-1)
 - `Part Machine`
 - `string Machine.GUID`
 - `void Machine:Shutdown()`
