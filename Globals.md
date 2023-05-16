@@ -1,17 +1,17 @@
 If you are looking for Roblox Lua Globals then you will find them [here](https://create.roblox.com/docs/reference/engine/globals/LuaGlobals), however a few of them are disabled due to reasons.
 
 ## **Table Of Contents**
-# **Machine**
+### **Machine**
 - `Part Machine`
 - `string Machine.GUID`
 - `void Machine:Shutdown()`
 - `void Machine:Send(any data)`
 - `event Machine.DataReceived(any data)`
 > Machine is the Part running the code
-# **JSON Functions**
+### **Getting Ports**
+- `Part GetPort(int id)`
+### **JSON Functions**
 - `string JSONEncode(any data)`
 - `table JSONDecode(string json)`
-# **Getting Ports**
-- `Part GetPort(int id)`
-# **Misc**
+### **Misc**
 - `void Beep (number pitch)`
