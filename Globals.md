@@ -44,7 +44,7 @@ Machine:Shutdown()
 ***
 
 ### **`void Machine:Send(any data)`**
-> Sends Data to all other Machines that are connected to the network using Ports. Can use nultiple arguments.
+> Sends Data to all other Machines that are connected to the network using Ports. Can use multiple arguments.
 
 **Code Example**
 
