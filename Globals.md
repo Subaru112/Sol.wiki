@@ -24,6 +24,7 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 > Returns the GUID of the Machine
 
 **Code Example**
+
 This code will print the GUID of the Machine
 ```lua
 print(Machine.GUID)
