@@ -6,3 +6,5 @@
   - [Getting Ports](https://github.com/Subaru112/Sol/wiki/Globals#getting-ports-1)
   - [JSON Functions](https://github.com/Subaru112/Sol/wiki/Globals#json-functions-1)
   - [Misc](https://github.com/Subaru112/Sol/wiki/Globals#misc-1)
+## **Parts and their Methods.**
+- [Part](https://github.com/Subaru112/Sol/wiki/Part)
