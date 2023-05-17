@@ -10,7 +10,7 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 ### [**Getting Ports**](https://github.com/Subaru112/Sol/wiki/Globals#getting-ports-1)
 - [`Part GetPort(int id)`](https://github.com/Subaru112/Sol/wiki/Globals#part-getportint-id)
 ### [**JSON Functions**](https://github.com/Subaru112/Sol/wiki/Globals#json-functions-1)
-- `string JSONEncode(any data)`
+- [`string JSONEncode(any data)`](https://github.com/Subaru112/Sol/wiki/Globals#string-jsonencodeany-data)
 - `table JSONDecode(string json)`
 ### **Misc**
 - `void Beep (number pitch)`
