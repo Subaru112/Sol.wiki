@@ -1,7 +1,7 @@
 The Part class, contains changeable and read-only values.
 Pro tip: :Configure method is not needed for configuring part values, you can directly access them like a table!
 
-**Example Code**
+**Code Example**
 
 ```lua
 local switch = GetPort(1):GetPart("Switch")
