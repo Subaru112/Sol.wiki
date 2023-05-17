@@ -21,8 +21,8 @@ print(switch.SwitchState)
 ### [**Methods**](https://github.com/Subaru112/Sol/wiki/Part#methods-1)
 - [`void Part:Configure(array configuration)`](https://github.com/Subaru112/Sol/wiki/Part#void-partconfigurearray-configuration)
 - [`void Part:Trigger()`](https://github.com/Subaru112/Sol/wiki/Part#void-parttrigger)
-### **Events**
-- `Event Part.Triggered()`
+### [**Events**](https://github.com/Subaru112/Sol/wiki/Part#events-1)
+- [`Event Part.Triggered()`](https://github.com/Subaru112/Sol/wiki/Part#event-parttriggered)
 
 ***
 
@@ -92,7 +92,7 @@ ind:Trigger()
 ***
 
 # **Events**
-> Event of the Part
+> Events of the Part
 ### **`Event Part.Triggered()`**
 > Fires when the Part is Triggered
 
