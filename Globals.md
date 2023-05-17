@@ -104,3 +104,20 @@ local t = {
 local s = JSONEncode(t)
 print(s)
 ```
+
+***
+
+### **`table JSONDecode(string json)`**
+> This function will decode the string in the JSON format and return the result.
+
+**Code Example**
+
+This code will decode a string into a string in the JSON format and print it in console
+```lua
+local t = {
+"Hello",
+"Have a nice day"
+}
+local s = JSONEncode(t)
+print(s)
+```
