@@ -88,3 +88,20 @@ This code will trigger an Indicator
 local ind = GetPort(1):GetPart("Indicator")
 ind:Trigger()
 ```
+
+***
+
+# **Events**
+> Event of the Part
+### **`Event Part.Triggered()`**
+> Fires when the Part is Triggered
+
+**Code Example**
+
+This code will generate a Beep noise when a Button is Triggered
+```lua
+local button = GetPort(1):GetPart("Button")
+button.Triggered:Connect(function()
+Beep(1)
+end)
+```
