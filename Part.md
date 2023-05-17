@@ -70,7 +70,7 @@ print(switch.SwitchState)
 
 **Code Example**
 
-> This code will turn on a Switch
+This code will turn on a Switch
 ```lua
 local switch = GetPort(1):GetPart("Switch")
 switch:Configure({SwitchState = true})
