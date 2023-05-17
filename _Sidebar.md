@@ -23,7 +23,6 @@
     - [Part.Triggered()](https://github.com/Subaru112/Sol/wiki/Part#event-parttriggered)
 
   Special Parts
-
   - [Port](https://github.com/Subaru112/Sol/wiki/Port)
     - [Port.GUID](https://github.com/Subaru112/Sol/wiki/Port#string-portguid)
     - [Port:GetPart(string name)](https://github.com/Subaru112/Sol/wiki/Port#void-portgetpartstring-name)
