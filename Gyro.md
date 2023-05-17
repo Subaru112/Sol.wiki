@@ -1,9 +1,9 @@
 Gyro is a part that can be configured to face towards a specified vector/angle
 
 ## **Table Of Contents**
-### **Methods**
-- `void Gyro:LookAtVector(Vector3 position)`
-- `void Gyro:LookAtAngle(CFrame angles)`
+### [**Methods**](https://github.com/Subaru112/Sol/wiki/Gyro#methods-1)
+- [`void Gyro:LookAtVector(Vector3 position)`](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatvectorvector3-position)
+- [`void Gyro:LookAtAngle(CFrame angles)`](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatanglecframe-angles)
 
 ***
 
