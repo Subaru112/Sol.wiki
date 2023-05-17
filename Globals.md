@@ -118,3 +118,17 @@ local s = '["Hello","Have a nice day"]'
 local t = JSONDecode(s)
 print(t)
 ```
+
+***
+
+# **Misc**
+> Misc functions
+### **`void Beep(number pitch)`**
+> The machine will generate a Beep noise with the given pitch.
+
+**Code Example**
+
+This code will generate a Beep noise with the pitch `1.5`
+```lua
+Beep(1.5)
+```
