@@ -1,9 +1,9 @@
 All of these parts shine a light.
 
 ## **Table Of Contents**
-### [**Methods**]()
-- [`void Light:SetLightColor(Color3 color)`]()
-- [`Color3 Light:GetLightColor()`]()
+### [**Methods**](https://github.com/Subaru112/Sol/wiki/Light,-LightTube,-SpotLight#methods-1)
+- [`void Light:SetLightColor(Color3 color)`](https://github.com/Subaru112/Sol/wiki/Light,-LightTube,-SpotLight#void-lightsetlightcolorcolor3-color)
+- [`Color3 Light:GetLightColor()`](https://github.com/Subaru112/Sol/wiki/Light,-LightTube,-SpotLight#color3-lightgetlightcolor)
 
 ***
 
