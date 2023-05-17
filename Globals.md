@@ -6,7 +6,7 @@ If you are looking for Roblox Lua Globals then you will find them [here](https:/
 - [`string Machine.GUID`](https://github.com/Subaru112/Sol/wiki/Globals#string-machineguid)
 - [`void Machine:Shutdown()`](https://github.com/Subaru112/Sol/wiki/Globals#void-machineshutdown)
 - [`void Machine:Send(any data)`](https://github.com/Subaru112/Sol/wiki/Globals#void-machinesendany-data)
-- [`event Machine.DataReceived(any data)`](https://github.com/Subaru112/Sol/wiki/Globals#event-machinedatareceivedany-data)
+- [`Event Machine.DataReceived(any data)`](https://github.com/Subaru112/Sol/wiki/Globals#event-machinedatareceivedany-data)
 ### [**Getting Ports**](https://github.com/Subaru112/Sol/wiki/Globals#getting-ports-1)
 - [`Part GetPort(int id)`](https://github.com/Subaru112/Sol/wiki/Globals#part-getportint-id)
 ### [**JSON Functions**](https://github.com/Subaru112/Sol/wiki/Globals#json-functions-1)
@@ -56,7 +56,7 @@ Machine:Send(Machine.GUID,"Ping")
 
 ***
 
-### **`event Machine.DataReceived(any data)`**
+### **`Event Machine.DataReceived(any data)`**
 > Fires when the Machine receives any Data that was sent using the `:Send` method.
 
 **Code Example**
