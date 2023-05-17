@@ -1,1 +1,1 @@
-Ports lets the Computer allow to communicate with connected Parts
+Ports allows the Computer to communicate with connected Parts
