@@ -11,13 +11,13 @@ print(switch.SwitchState)
 
 ## **Table Of Contents**
 ### [**Properties**](https://github.com/Subaru112/Sol/wiki/Part#properties-1)
-- `string Part.Name`
-- `number Part.Health`
-- `number Part.Temperature`
-- `number Part.Transparency`
-- `Color3 Part.Color`
-- `bool Part.Anchored`
-- `Vector3 Part.Size`
+- [`string Part.Name`](https://github.com/Subaru112/Sol/wiki/Part#string-partname)
+- [`number Part.Health`](https://github.com/Subaru112/Sol/wiki/Part#number-parthealth)
+- [`number Part.Temperature`](https://github.com/Subaru112/Sol/wiki/Part#number-parttemperature)
+- [`number Part.Transparency`](https://github.com/Subaru112/Sol/wiki/Part#number-parttransparency)
+- [`Color3 Part.Color`](https://github.com/Subaru112/Sol/wiki/Part#color3-partcolor)
+- [`bool Part.Anchored`](https://github.com/Subaru112/Sol/wiki/Part#bool-partanchored)
+- [`Vector3 Part.Size`](https://github.com/Subaru112/Sol/wiki/Part#vector3-partsize)
 ### **Methods**
 - `void Part:Configure(array configuration)`
 - `void Part:Trigger()`
