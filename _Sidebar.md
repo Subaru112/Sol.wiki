@@ -32,3 +32,6 @@
   - [Gyro](https://github.com/Subaru112/Sol/wiki/Gyro)
     - [Gyro:LookAtVector(Vector3 position)](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatvectorvector3-position)
     - [Gyro:LookAtAngle(CFrame angles)](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatanglecframe-angles)
+  - [Light, LightTube, Spotlight]()
+    - [void Light:SetLightColor(Color3 color)](https://github.com/Subaru112/Sol/wiki/Light,-LightTube,-SpotLight#void-lightsetlightcolorcolor3-color)
+    - [Color3 Light:GetLightColor()](https://github.com/Subaru112/Sol/wiki/Light,-LightTube,-SpotLight#color3-lightgetlightcolor)
