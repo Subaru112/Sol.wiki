@@ -9,6 +9,13 @@
 ## **Parts**
 - [Part](https://github.com/Subaru112/Sol/wiki/Part)
   - [Properties](https://github.com/Subaru112/Sol/wiki/Part#properties-1)
+    - [Part.Name]()
+    - [Part.Health]()
+    - [Part.Temperature]()
+    - [Part.Transparency]()
+    - [Part.Color]()
+    - [Part.Anchored]()
+    - [Part.Size]()
   - [Methods](https://github.com/Subaru112/Sol/wiki/Part#methods-1)
   - [Events](https://github.com/Subaru112/Sol/wiki/Part#events-1)
   - [Port](https://github.com/Subaru112/Sol/wiki/Port)
