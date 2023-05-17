@@ -10,7 +10,7 @@ print(switch.SwitchState)
 ```
 
 ## **Table Of Contents**
-### **Properties**
+### [**Properties**](https://github.com/Subaru112/Sol/wiki/Part#properties-1)
 - `string Part.Name`
 - `number Part.Health`
 - `number Part.Temperature`
@@ -27,3 +27,38 @@ print(switch.SwitchState)
 ***
 
 # **Properties**
+> Properties of the part
+### **`string Part.Name`**
+> Returns the Name of the Part
+
+***
+
+### **`number Part.Health`**
+> Returns the Health of the Part
+
+***
+
+### **`number Part.Temperature`**
+> Returns the Temperature of the Part
+
+***
+
+### **`number Part.Transparency`**
+> Returns the Transparency of the Part
+
+***
+
+### **`Color3 Part.Color`**
+> Returns the Color of the Part
+
+***
+
+### **`bool Part.Anchored`**
+> Returns the Anchored property of the Part
+
+***
+
+### **`Vector3 Part.Size`**
+> Returns the Size of the Part
+
+***
