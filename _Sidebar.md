@@ -12,5 +12,5 @@
   - [Methods](https://github.com/Subaru112/Sol/wiki/Part#methods-1)
   - [Events](https://github.com/Subaru112/Sol/wiki/Part#events-1)
   - [Gyro](https://github.com/Subaru112/Sol/wiki/Gyro)
-    - [](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatvectorvector3-position)
-    - [](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatanglecframe-angles)
+    - [void Gyro:LookAtVector(Vector3 position)](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatvectorvector3-position)
+    - [void Gyro:LookAtAngle(CFrame angles)](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatanglecframe-angles)
