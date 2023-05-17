@@ -75,3 +75,16 @@ This code will turn on a Switch
 local switch = GetPort(1):GetPart("Switch")
 switch:Configure({SwitchState = true})
 ```
+
+***
+
+### **`void Part:Trigger()`**
+> Triggers the Part
+
+**Code Example**
+
+This code will trigger an Indicator
+```lua
+local ind = GetPort(1):GetPart("Indicator")
+Ind:Trigger()
+```
