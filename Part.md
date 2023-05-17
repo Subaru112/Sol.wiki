@@ -20,7 +20,7 @@ print(switch.SwitchState)
 - [`Vector3 Part.Size`](https://github.com/Subaru112/Sol/wiki/Part#vector3-partsize)
 ### [**Methods**](https://github.com/Subaru112/Sol/wiki/Part#methods-1)
 - [`void Part:Configure(array configuration)`](https://github.com/Subaru112/Sol/wiki/Part#void-partconfigurearray-configuration)
-- `void Part:Trigger()`
+- [`void Part:Trigger()`](https://github.com/Subaru112/Sol/wiki/Part#void-parttrigger)
 ### **Events**
 - `Event Part.Triggered()`
 
