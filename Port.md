@@ -64,6 +64,7 @@ Port:Send(Machine.GUID,"Ping")
 
 ***
 
+# **Events**
 ### **`Event Port.DataReceived(any data)`**
 > Fires when the Port receives any Data that was sent using the `:Send` method.
 
