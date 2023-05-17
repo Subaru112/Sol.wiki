@@ -11,3 +11,4 @@
   - [Properties](https://github.com/Subaru112/Sol/wiki/Part#properties-1)
   - [Methods](https://github.com/Subaru112/Sol/wiki/Part#methods-1)
   - [Events](https://github.com/Subaru112/Sol/wiki/Part#events-1)
+  - [Gyro](https://github.com/Subaru112/Sol/wiki/Gyro)
