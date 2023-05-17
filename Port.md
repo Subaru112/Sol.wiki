@@ -14,3 +14,11 @@ Ports allows the Computer to communicate with connected Parts
 
 # **Properties**
 > Special properties of the Port
+### `string Port.GUID`
+> Returns the GUID of the Computer attached to the Port
+
+**Code Example**
+This code will print the GUID
+```lua
+print(GetPort(1).GUID)
+```
