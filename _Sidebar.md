@@ -17,7 +17,7 @@
     - [Part.Anchored](https://github.com/Subaru112/Sol/wiki/Part#bool-partanchored)
     - [Part.Size](https://github.com/Subaru112/Sol/wiki/Part#vector3-partsize)
   - [Methods](https://github.com/Subaru112/Sol/wiki/Part#methods-1)
-    - [Part:Configure(array configuration)](https://github.com/Subaru112/Sol/wiki/Part#void-partconfigurearray-configuration)
+    - [Part:Configure(array config)](https://github.com/Subaru112/Sol/wiki/Part#void-partconfigurearray-configuration)
     - [Part:Trigger()](https://github.com/Subaru112/Sol/wiki/Part#void-parttrigger)
   - [Events](https://github.com/Subaru112/Sol/wiki/Part#events-1)
     - [Part.Triggered()](https://github.com/Subaru112/Sol/wiki/Part#event-parttriggered)
