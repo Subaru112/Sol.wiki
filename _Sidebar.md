@@ -21,13 +21,15 @@
     - [Part:Trigger()](https://github.com/Subaru112/Sol/wiki/Part#void-parttrigger)
   - [Events](https://github.com/Subaru112/Sol/wiki/Part#events-1)
     - [Part.Triggered()](https://github.com/Subaru112/Sol/wiki/Part#event-parttriggered)
+
   Parts
+
   - [Port](https://github.com/Subaru112/Sol/wiki/Port)
-    - [`Port.GUID`](https://github.com/Subaru112/Sol/wiki/Port#string-portguid)
-    - [`Port:GetPart(string name)`](https://github.com/Subaru112/Sol/wiki/Port#void-portgetpartstring-name)
-    - [`Port:GetParts(string name)`](https://github.com/Subaru112/Sol/wiki/Port#void-portgetpartsstring-name)
-    - [`Port:Send(any data)`](https://github.com/Subaru112/Sol/wiki/Port#void-portsendany-data)
-    - [`Port.DataReceived(any data)`](https://github.com/Subaru112/Sol/wiki/Port#event-portdatareceivedany-data)
+    - [Port.GUID](https://github.com/Subaru112/Sol/wiki/Port#string-portguid)
+    - [Port:GetPart(string name)](https://github.com/Subaru112/Sol/wiki/Port#void-portgetpartstring-name)
+    - [Port:GetParts(string name)](https://github.com/Subaru112/Sol/wiki/Port#void-portgetpartsstring-name)
+    - [Port:Send(any data)](https://github.com/Subaru112/Sol/wiki/Port#void-portsendany-data)
+    - [Port.DataReceived(any data)](https://github.com/Subaru112/Sol/wiki/Port#event-portdatareceivedany-data)
   - [Gyro](https://github.com/Subaru112/Sol/wiki/Gyro)
     - [Gyro:LookAtVector(Vector3 position)](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatvectorvector3-position)
     - [Gyro:LookAtAngle(CFrame angles)](https://github.com/Subaru112/Sol/wiki/Gyro#void-gyrolookatanglecframe-angles)
