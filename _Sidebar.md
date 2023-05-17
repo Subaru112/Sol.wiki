@@ -22,7 +22,7 @@
   - [Events](https://github.com/Subaru112/Sol/wiki/Part#events-1)
     - [Part.Triggered()](https://github.com/Subaru112/Sol/wiki/Part#event-parttriggered)
 
-  Parts
+  Special Parts
 
   - [Port](https://github.com/Subaru112/Sol/wiki/Port)
     - [Port.GUID](https://github.com/Subaru112/Sol/wiki/Port#string-portguid)
