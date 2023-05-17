@@ -112,12 +112,9 @@ print(s)
 
 **Code Example**
 
-This code will decode a string into a string in the JSON format and print it in console
+This code will decode a string in the JSON format into a table and print it in console
 ```lua
-local t = {
-"Hello",
-"Have a nice day"
-}
-local s = JSONEncode(t)
-print(s)
+local s = '["Hello","Have a nice day"]'
+local t = JSONDecode(s)
+print(t)
 ```
