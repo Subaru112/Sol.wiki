@@ -85,3 +85,22 @@ This code will return the Port with the PortID `1`
 ```lua
 local Port1 = GetPort(1)
 ```
+
+***
+
+# **JSON Functions**
+> These functions allow for converting to and from json.
+### **`string JSONEncode(any data)`**
+> This function will encode the data into the JSON format and return it as a string.
+
+**Code Example**
+
+This code will convert a table into a string in the JSON format and print it in console
+```lua
+local t = {
+"Hello",
+"Have a nice day"
+}
+local s = JSONEncode(t)
+print(s)
+```
