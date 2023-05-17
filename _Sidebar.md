@@ -8,3 +8,4 @@
   - [Misc](https://github.com/Subaru112/Sol/wiki/Globals#misc-1)
 ## **Parts**
 - [Part](https://github.com/Subaru112/Sol/wiki/Part)
+  - [Properties](https://github.com/Subaru112/Sol/wiki/Part#properties-1)
