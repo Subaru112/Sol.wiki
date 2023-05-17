@@ -18,3 +18,16 @@ This code will cause the Gyro to look at the position `0, 0, 0`
 local gyro = GetPort(1):GetPart("Gyro")
 gyro:LookAtVector(Vector3.new(0,0,0))
 ```
+
+***
+
+### `void Gyro:LookAtAngle(CFrame angles)`
+> Makes the Gyro point at a certain Angle
+
+**Code Example**
+
+This code will cause the Gyro to point towards the angle `0, 45, 0`
+```lua
+local gyro = GetPort(1):GetPart("Gyro")
+gyro:LookAtAngle(CFrame.Angles(0,math.rad(45),0))
+```
