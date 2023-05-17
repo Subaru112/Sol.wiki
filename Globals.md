@@ -29,6 +29,8 @@ This code will print the GUID of the Machine
 print(Machine.GUID)
 ```
 
+***
+
 ### **`void Machine:Shutdown()`**
 > Turns off the machine
 
@@ -38,6 +40,8 @@ This code will turn off the Machine
 ```lua
 Machine:Shutdown()
 ```
+
+***
 
 ### **`void Machine:Send(any data)`**
 > Sends Data to all other Machines that are connected to the network using Ports. Can use multiple arguments.
@@ -49,6 +53,8 @@ This code will send the GUID of the Machine and a string `"Ping"` after 1 second
 wait(1)
 Machine:Send(Machine.GUID,"Ping")
 ```
+
+***
 
 ### **`Event Machine.DataReceived(any data)`**
 > Fires when the Machine receives any Data that was sent using the `:Send` method.
@@ -98,6 +104,8 @@ local t = {
 local s = JSONEncode(t)
 print(s)
 ```
+
+***
 
 ### **`table JSONDecode(string json)`**
 > This function will decode the string in the JSON format and return the result.
