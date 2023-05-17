@@ -27,7 +27,7 @@ print(switch.SwitchState)
 ***
 
 # **Properties**
-> Properties of the part
+> Properties of the Part
 ### **`string Part.Name`**
 > Returns the Name of the Part
 
@@ -62,3 +62,16 @@ print(switch.SwitchState)
 > Returns the Size of the Part
 
 ***
+
+# **Methods**
+> Methods of the Part
+### **`void Part:Configure(array configuration)`**
+> Configures the Part's values (ps, this method doesn't need to be used, check top of the page)
+
+**Code Example**
+
+> This code will turn on a Switch
+```lua
+local switch = GetPort(1):GetPart("Switch")
+switch:Configure({SwitchState = true})
+```
