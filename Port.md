@@ -51,3 +51,31 @@ local switches = GetPort(1):GetParts("Switch")
 
 ***
 
+### **`void Port:Send(any data)`**
+> Sends Data to all other Machines that are connected. Can use multiple arguments.
+
+**Code Example**
+
+This code will send the GUID of the Machine and a string `"Ping"` after 1 second
+```lua
+wait(1)
+Port:Send(Machine.GUID,"Ping")
+```
+
+***
+
+### **`Event Port.DataReceived(any data)`**
+> Fires when the Port receives any Data that was sent using the `:Send` method.
+
+**Code Example**
+
+> This code is a continuation of the one from above and to see results it should be executed by a different Machine.
+
+The code will listen for a GUID as the first argument and if it receives a string `"Ping"` as the second argument then it will generate a Beep noise.
+```lua
+Port.DataReceived:Connect(function(GUID,message)
+if message == "Ping" then
+Beep(1)
+end
+end)
+```
