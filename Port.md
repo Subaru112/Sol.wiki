@@ -1,14 +1,14 @@
 Ports allows the Computer to communicate with connected Parts
 
 ## **Table Of Contents**
-### **Properties**
-- `string Port.GUID`
-### **Methods**
-- `void Port:GetPart(string name)`
-- `void Port:GetParts(string name)`
-- `void Port:Send(any data)`
-### **Events**
-- `Event Port.DataReceived(any data)`
+### [**Properties**](https://github.com/Subaru112/Sol/wiki/Port#properties-1)
+- [`string Port.GUID`](https://github.com/Subaru112/Sol/wiki/Port#string-portguid)
+### [**Methods**](https://github.com/Subaru112/Sol/wiki/Port#methods-1)
+- [`void Port:GetPart(string name)`](https://github.com/Subaru112/Sol/wiki/Port#void-portgetpartstring-name)
+- [`void Port:GetParts(string name)`](https://github.com/Subaru112/Sol/wiki/Port#void-portgetpartsstring-name)
+- [`void Port:Send(any data)`](https://github.com/Subaru112/Sol/wiki/Port#void-portsendany-data)
+### [**Events**](https://github.com/Subaru112/Sol/wiki/Port#events-1)
+- [`Event Port.DataReceived(any data)`](https://github.com/Subaru112/Sol/wiki/Port#event-portdatareceivedany-data)
 
 ***
 
