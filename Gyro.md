@@ -8,7 +8,7 @@ Gyro is a part that can be configured to face towards a specified vector/angle
 ***
 
 # **Methods**
-### ``void Gyro:LookAtVector(Vector3 position)`
+### `void Gyro:LookAtVector(Vector3 position)`
 > Makes the Gyro point at a Vector (position)
 
 **Code Example**
