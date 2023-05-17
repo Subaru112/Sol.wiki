@@ -86,5 +86,5 @@ switch:Configure({SwitchState = true})
 This code will trigger an Indicator
 ```lua
 local ind = GetPort(1):GetPart("Indicator")
-Ind:Trigger()
+ind:Trigger()
 ```
