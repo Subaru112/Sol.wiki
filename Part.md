@@ -18,8 +18,8 @@ print(switch.SwitchState)
 - [`Color3 Part.Color`](https://github.com/Subaru112/Sol/wiki/Part#color3-partcolor)
 - [`bool Part.Anchored`](https://github.com/Subaru112/Sol/wiki/Part#bool-partanchored)
 - [`Vector3 Part.Size`](https://github.com/Subaru112/Sol/wiki/Part#vector3-partsize)
-### **Methods**
-- `void Part:Configure(array configuration)`
+### [**Methods**](https://github.com/Subaru112/Sol/wiki/Part#methods-1)
+- (`void Part:Configure(array configuration)`](https://github.com/Subaru112/Sol/wiki/Part#void-partconfigurearray-configuration)
 - `void Part:Trigger()`
 ### **Events**
 - `Event Part.Triggered()`
