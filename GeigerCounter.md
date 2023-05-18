@@ -1,1 +1,1 @@
-GeigerCounter:GetReading
+number GeigerCounter:GetReading()
