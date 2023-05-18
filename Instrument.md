@@ -1,0 +1,1 @@
+any Instrument:GetReading(int reading)
