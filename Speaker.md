@@ -1,1 +1,1 @@
-Speaker:Chat
+void Speaker:Chat()
