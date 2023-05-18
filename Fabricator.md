@@ -1,2 +1,2 @@
-void Fabricator:Craft(Item)
-Event Fabricator.Crafted(Item)
+void Fabricator:Craft(string item)
+Event Fabricator.Crafted(string item)
