@@ -1,1 +1,1 @@
-void LifeSensor:GetReading()
+dictionary LifeSensor:GetReading()
